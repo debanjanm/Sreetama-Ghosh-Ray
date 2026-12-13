@@ -1,8 +1,8 @@
-# Round 1: Personal HR Interview — Answer Practice
+# Personal HR Interview — Answer Practice
 
 These are **draft speaking prompts**, not verified personal statements. Sreetama should replace bracketed details, remove anything she cannot defend, and practise naturally. Use the current resume as the source of facts. Keep most answers to 45–90 seconds.
 
-For HR domain answer models, see [Round 2: HR Domain](<../02 HR Domain Round/HR_Domain_Round_Guide.md>).
+For HR domain answer models, see [HR Domain Round](<../HR Domain Round/HR_Domain_Round_Guide.md>).
 
 ## Core questions
 

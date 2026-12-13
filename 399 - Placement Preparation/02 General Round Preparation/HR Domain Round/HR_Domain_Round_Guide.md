@@ -1,4 +1,4 @@
-# Round 2: HR Domain (Technical) Interview
+# HR Domain (Technical) Interview
 
 Tests core HRM knowledge for HR openings: recruitment, compensation, performance management, L&D, employee relations, Labour Codes and HR analytics. Often merged into the personal interview, but some panels run it separately. Government HR exams (IBPS SO HR, BHEL, NSC) test the same subjects as Professional Knowledge.
 
@@ -59,7 +59,7 @@ The four Labour Codes took effect on **21 November 2025** and replaced 29 centra
 - **How to apply**: You don't need section numbers. Know which code a scenario falls under. For example, a layoff scenario falls under the Industrial Relations Code (formerly the Industrial Disputes Act).
 - **Changes worth knowing**: Fixed-term employees now get gratuity after **one year** of continuous service, instead of the five years that apply to permanent staff. The codes also introduce a common definition of "wages" and cover gig and platform workers under social security. Confirm any number you quote against the current rules.
 - **Common pattern**: "What's the maternity leave entitlement in India?" is a frequent direct-recall question. The answer is **26 weeks**, introduced by the Maternity Benefit (Amendment) Act, 2017 and carried into the Code on Social Security. The crèche requirement applies to establishments with **50 or more employees**, not 10.
-- **Her own link**: At IOCL she compared the Labour Law Compendium with the four codes. Expect a follow-up on this, and describe only what she actually did (see [Experience Deep Dive](<../03 Experience Round/Experience_Deep_Dive_Questions.md>), Q34–35).
+- **Her own link**: At IOCL she compared the Labour Law Compendium with the four codes. Expect a follow-up on this, and describe only what she actually did (see [Experience Deep Dive](<../Experience Round/Experience_Deep_Dive_Questions.md>), Q34–35).
 
 ### HR Analytics (Basic Awareness)
 - **Core concepts**: attrition rate, employee engagement scores, HR dashboards, predictive attrition modeling (conceptual, not statistical depth expected at fresher level).
