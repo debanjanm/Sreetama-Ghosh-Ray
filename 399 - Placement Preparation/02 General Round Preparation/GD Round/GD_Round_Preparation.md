@@ -58,6 +58,16 @@
 - Startups failing — is it a funding problem or an idea problem?
 - Customer satisfaction vs profit maximization
 
+### HR-Specific (most likely for HR placements)
+- Will the four Labour Codes (in force since 21 Nov 2025) help employers, employees, or both?
+- Should gig and platform workers get the same social security as regular employees?
+- AI in recruitment: opportunity or risk? (worked example in [GD_Practice_Examples.md](GD_Practice_Examples.md))
+- Pay transparency: good for employees and employers? (worked example in [GD_Practice_Examples.md](GD_Practice_Examples.md))
+- Moonlighting: should employees be allowed a second job?
+- Is the POSH Act working in practice, especially in small organisations?
+- Fixed-term contracts versus permanent jobs: flexibility or insecurity?
+- Should HR be measured on business metrics (attrition cost, time-to-hire) or employee experience?
+
 ### Abstract Topics (used to test creativity, not just knowledge)
 - "Blue is better than red"
 - "If I were invisible for a day"
@@ -70,7 +80,7 @@
 
 - **Enter early, but not aggressively**: One of the best times to speak is in the first 3–4 entries — shows initiative, but don't cut off others mid-sentence.
 - **Listen actively**: Note down 2-3 keywords from what others say — helps you build on/counter their points instead of repeating.
-- **Use data/examples**: A stat, real company example, or news reference makes your point stand out.
+- **Use data/examples**: A stat, real company example, or news reference makes your point stand out. Use only a number whose source you can name if asked ("PIB, November 2025"). A wrong number hurts more than no number.
 - **Stay balanced**: Present both sides before giving your stance — shows maturity, not just opinion.
 - **Body language matters**: Sit upright, make eye contact with the whole group (not just moderator), avoid fidgeting.
 - **Don't argue, discuss**: Disagree with the point, not the person. Use phrases like "I'd like to add a different perspective..." instead of "You're wrong."
@@ -94,7 +104,7 @@ If the topic is something you know little about, don't panic — GDs test reason
    - Pros / Cons or Different viewpoints
    - Your stance + one example or reasoning
 6. **Leverage what others say**: Let 2-3 people speak first, absorb their points, then contribute a related or contrasting angle — you don't have to open on an unknown topic.
-7. **Stay calm and don't bluff facts**: If unsure of a stat, speak in reasoned generalities ("Studies suggest…", "It's widely believed that…") rather than inventing numbers.
+7. **Stay calm and don't bluff facts**: If unsure of a stat, argue from reasoning or an example you know ("In my internship I saw…", "Logically, if X then Y…") rather than inventing numbers. Avoid vague claims like "Studies suggest…": an evaluator may ask which study.
 8. **Fall back on soft skills**: Even with limited content, active listening, good body language, and a confident closing statement can still leave a strong impression.
 
 ---
@@ -110,13 +120,13 @@ Pattern: **Open** (define/frame + stance or a stat/question) → **Add** (each t
 - **Add (closing angle)**: "So maybe the real ask is regulation and reskilling policy keeping pace with AI adoption, not slowing AI down."
 
 ### Topic: "Social media: boon or bane?"
-- **Start**: "Social media connects over 4 billion people daily — but connection and well-being aren't the same thing, and that gap is where this debate lives."
+- **Start**: "Social media now connects billions of people — but connection and well-being aren't the same thing, and that gap is where this debate lives."
 - **Add**: "Adding to that — for small businesses and creators, it's been a genuine boon, cutting out expensive marketing and giving direct reach to customers."
 - **Add (counter)**: "True, but the same platforms are also linked to rising anxiety and comparison culture among teenagers, so the benefit isn't evenly distributed across age groups."
-- **Add (example)**: "Instagram's own internal research on teen mental health is a good example of this tension surfacing publicly."
+- **Add (example)**: "Instagram's own internal research on teen mental health, reported by the Wall Street Journal in 2021, is a good example of this tension surfacing publicly."
 
 ### Topic: "Should the 4-day work week be adopted in India?"
-- **Start**: "Countries like the UK and Iceland ran large 4-day-week trials and found productivity stayed flat or improved — that data point is what makes this worth discussing seriously, not dismissing as a fantasy."
+- **Start**: "Iceland's public-sector trials and a UK pilot with dozens of companies reported that output held steady while employee well-being improved — that result is what makes this worth discussing seriously, not dismissing as a fantasy."
 - **Add**: "One point to add — India's service and IT sector, which runs on client hours across time zones, would find this harder to implement than manufacturing or product companies."
 - **Add (counter)**: "Also worth noting, 'productivity' in those trials was often self-reported — we should be cautious about generalizing results to a much larger, more diverse workforce like India's."
 - **Add (closing)**: "So a pilot in specific sectors before a blanket policy seems like the more practical path."
@@ -125,7 +135,7 @@ Pattern: **Open** (define/frame + stance or a stat/question) → **Add** (each t
 - **Start**: "Most companies claim to promote on merit, but seniority still quietly decides tie-breaks — the real question is which one should win when both are in conflict."
 - **Add**: "To add to that, merit-based systems risk being biased too — 'merit' is often judged by whoever controls the metric, which can favor visibility over actual contribution."
 - **Add (counter)**: "Fair, but purely seniority-based systems demotivate high performers early in their career, which is a bigger retention risk for younger workforces today."
-- **Add (balance)**: "Maybe the answer isn't either/or — a hybrid, like Google's or Microsoft's leveling systems, that weighs both experience and demonstrated impact."
+- **Add (balance)**: "Maybe the answer isn't either/or — a hybrid, where seniority sets minimum eligibility and demonstrated performance decides among eligible people."
 
 ### Topic: Abstract — "Zero"
 - **Start**: "Zero is the most powerful 'nothing' in history — without it, we wouldn't have algebra, computing, or even a place-value number system."

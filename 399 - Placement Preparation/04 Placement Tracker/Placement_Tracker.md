@@ -124,5 +124,5 @@ Before accepting, read the offer letter fully, ask about anything unclear, and k
 - [ ] Send any pending follow-ups.
 - [ ] Reply to unanswered emails and messages from the placement cell.
 - [ ] Spend the week's practice time on the weakest area from the [error log](../02%20General%20Round%20Preparation/Aptitude%20Round/Aptitude_Error_Log.md).
-- [ ] Check [HR interview](<../02 General Round Preparation/HR Interview Round/HR_Interview_Preparation.md>) answers for each upcoming interview.
+- [ ] Run through the three [HR interview rounds](<../02 General Round Preparation/HR Interview Round/README.md>) for each upcoming interview.
 - [ ] Research each upcoming company and add a profile to `03 Company-Specific Preparation`.
