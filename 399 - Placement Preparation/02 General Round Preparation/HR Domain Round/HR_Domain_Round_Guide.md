@@ -2,6 +2,8 @@
 
 Tests core HRM knowledge for HR openings: recruitment, compensation, performance management, L&D, employee relations, Labour Codes and HR analytics. Often merged into the personal interview, but some panels run it separately. Government HR exams (IBPS SO HR, BHEL, NSC) test the same subjects as Professional Knowledge.
 
+This page is the quick overview. **For full notes on each subject, use the [Topics folder](Topics/README.md)** (11 files: HRM basics, recruitment, training, performance, pay, OB, OD, Labour Codes, discipline and POSH, analytics, trends and PSU HR).
+
 ---
 
 ## 1. Subtopics by Difficulty
