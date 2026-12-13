@@ -1,4 +1,4 @@
-# 208 - Internship (IOCL, Semester 2)
+# 208 - Internship 1 (IOCL, Semester 2)
 
 | Folder | Contents |
 |---|---|
