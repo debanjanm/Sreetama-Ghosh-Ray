@@ -1,6 +1,6 @@
-# Round 1: Personal HR Interview
+# Personal HR Interview
 
-Behavioural round asked in every HR interview: personality, motivation, communication, ethics and culture fit. Practise answers in [Personal_HR_Answer_Practice.md](Personal_HR_Answer_Practice.md). The other rounds are [Round 2: HR Domain](<../02 HR Domain Round/HR_Domain_Round_Guide.md>) and [Round 3: Experience](<../03 Experience Round/Experience_Round_Question_Bank.md>).
+Behavioural round asked in every HR interview: personality, motivation, communication, ethics and culture fit. Practise answers in [Personal_HR_Answer_Practice.md](Personal_HR_Answer_Practice.md). The other rounds are [HR Domain Round](<../HR Domain Round/HR_Domain_Round_Guide.md>) and [Experience Round](<../Experience Round/Experience_Round_Question_Bank.md>).
 
 ---
 
