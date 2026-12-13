@@ -74,7 +74,7 @@ The full common HR syllabus, with emphasis on **banking HR and applied HR**:
 | 9–10 | Full 2.5-hour papers every 3 days; ask a faculty member at MSSW to mark two of them |
 | 11–12 | Revise frameworks, Labour Codes numbers and current HR news; interview prep |
 
-**Practice bank of answers:** save each timed answer in `03 EXIM Bank/answers/` with the date, so she builds a reusable answer library (it also helps IBPS Mains descriptive and interviews).
+**Practice bank of answers:** save each timed answer in `04 EXIM Bank/answers/` with the date, so she builds a reusable answer library (it also helps IBPS Mains descriptive and interviews).
 
 ## 6. Interview (30%)
 
