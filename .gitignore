@@ -1,1 +1,18 @@
 .DS_Store
+
+# Large binaries: kept locally, not committed. Backup: K2 F1 Document Manager (see LARGE_FILES.md).
+# Files already tracked before this rule stay tracked until removed with `git rm --cached`.
+*.pdf
+*.ppt
+*.pptx
+*.key
+*.numbers
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+
+# Installed dependencies (also matches symlinks) and build scratch
+node_modules
+*.ndjson
