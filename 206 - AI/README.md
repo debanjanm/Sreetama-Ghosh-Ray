@@ -1,4 +1,4 @@
-# 206 - AI
+# 206 - AI (AI in HR)
 
 | Folder | Contents |
 |---|---|
