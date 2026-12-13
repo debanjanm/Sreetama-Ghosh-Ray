@@ -31,6 +31,8 @@ Only notes and small working files (`.md`, `.docx`, `.xlsx`, `.csv`) are committ
 | `104 - LL` | MH/24C/104 | Labour Legislation I | 4 |
 | `105 - MM` | MH/25E/105B | Fundamentals of Marketing Management (elective) | 3 |
 | `106 - AE` | MH/25SE/106 | Advanced Excel for HR Managers | 2 |
+| `107 - Soft Skills` | MH/24AE/107 | Soft Skills | 2 |
+| `108 - Observational Visit` | MH/24R/108 | Observational Visit | - |
 
 ### Semester 2
 
