@@ -1,4 +1,4 @@
-# Experience Round — Deep-Dive Questions and Follow-ups
+# Round 3: Experience Interview — Deep-Dive Questions and Follow-ups
 
 Use with [Experience Round Question Bank](Experience_Round_Question_Bank.md) and the **resume version actually submitted**. These questions expand the existing bank rather than providing scripted answers. For every claim, say whether she **observed, assisted, drafted, calculated, analysed, or owned** the work. Use anonymous hypothetical examples where real records are confidential.
 
@@ -35,7 +35,7 @@ For each question, first answer in **45–60 seconds**: context → exact task �
 22. Did you use formulas, filters, Pivot Tables, or VLOOKUP in actual work there? *Show a small fictional example only for tools you truly used.*
 23. How did you protect banking details and identity numbers while updating the sheet? *Who could review or authorise a change?*
 24. What happened when a date of joining changed after documents had been drafted? *Which downstream records needed rechecking?*
-25. Explain how the New Joining Checklist was used. *Was “100% adherence” measured over every new hire, a sampled set, or only files you handled?*
+25. Explain how the New Joining Checklist was used. *How did you confirm each joiner's file was complete, and who signed it off?* (Resumes v2 and v3 claimed "100% adherence"; v4 onward drops it. Only prepare to defend that number if a v2 or v3 resume was submitted somewhere.)
 26. How did onboarding differ between Infrastructure and Healthcare? *Which differences did you see personally?*
 27. What were the quality checks for ID cards? *How would you handle a missing blood group rather than guessing?*
 28. How were resigned employee files indexed and retrieved? *What access or retention rules were you instructed to follow?*
@@ -102,7 +102,7 @@ For each question, first answer in **45–60 seconds**: context → exact task �
 - “You say **audited** a compendium. Was this a formal audit or an intern's comparison?”
 - “You say **administered** a survey. Did you design, distribute, collect, enter, and analyse it yourself?”
 - “You say **supported** induction. Name your precise deliverables.”
-- “You say **100% adherence**. Show the numerator and denominator.”
+- “You say you **ran** the New Joining Checklist. How many joiners, and what did you check for each?” (If an older resume with "100% adherence" was submitted, be ready to give the numerator and denominator.)
 - “You mention SAP/ERP/ESS. Which did you log into and perform a task in?”
 - “What happened to the one case between 103 eligible records and n=102?”
 - “Which achievement can you verify without exposing employer or respondent data?”

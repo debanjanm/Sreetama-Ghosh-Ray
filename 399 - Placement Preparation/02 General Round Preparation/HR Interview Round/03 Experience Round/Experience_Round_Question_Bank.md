@@ -1,4 +1,4 @@
-# Experience Round — Resume Defence and Story Bank
+# Round 3: Experience Interview — Resume Defence and Story Bank
 
 Use the latest resume alongside this file. Questions below are prompts, not evidence that an activity happened exactly as described. For every answer, separate **observed**, **assisted**, and **personally executed** work. Confirm numbers and dates against records before interviews; never disclose confidential employee or bank information.
 
@@ -24,7 +24,7 @@ Use the latest resume alongside this file. Questions below are prompts, not evid
 2. How did you verify offer, appointment, and confirmation letters? Which fields were checked?
 3. Which documents belonged in the onboarding file, and how did you handle missing or inconsistent information?
 4. What fields did you maintain in the Employee Master Sheet? How did you avoid errors and restrict access?
-5. The resume says **100% onboarding adherence**. What was the denominator, time period, and evidence? If this cannot be verified, revise the claim before an interview.
+5. How many joiners went through the New Joining Checklist while you were there, and how did you confirm each file was complete? (Resumes v2 and v3 said "100% onboarding adherence"; v4 onward drops it. If an older version was submitted, know the denominator, time period and evidence.)
 6. What checks did you make when preparing ID cards? What did you do if information conflicted?
 7. What did you learn about secure archiving of resigned employee records?
 
@@ -76,7 +76,7 @@ Use the latest resume alongside this file. Questions below are prompts, not evid
 
 ## Resume checks before applying
 
-- Resolve the degree-name inconsistency between the resume summary and education section.
+- Resolve the degree-name inconsistency: the correct title is M.A. in Human Resource Management (MA HRM), but the v5 education table still says "MA in Social Work (HR Specialization)".
 - Confirm internship end dates and whether an internship still in progress is described in past tense.
-- Verify all numbers (27 branches, 30 employees, 25+ surveyed, 132/103/102 responses, 61%, 100% adherence) and define what each counts.
+- Verify all numbers (27 branches, 30 employees, 25+ surveyed, 132/103/102 responses, 61%) and define what each counts.
 - Check that labour-law statements reflect what she studied and what was in force at the relevant time; avoid presenting a classroom comparison as a legal compliance audit unless that was the actual assignment.

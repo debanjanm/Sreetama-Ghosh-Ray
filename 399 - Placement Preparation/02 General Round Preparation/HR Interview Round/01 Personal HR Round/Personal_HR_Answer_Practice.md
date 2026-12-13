@@ -1,14 +1,16 @@
-# HR Interview — Answer Practice
+# Round 1: Personal HR Interview — Answer Practice
 
 These are **draft speaking prompts**, not verified personal statements. Sreetama should replace bracketed details, remove anything she cannot defend, and practise naturally. Use the current resume as the source of facts. Keep most answers to 45–90 seconds.
+
+For HR domain answer models, see [Round 2: HR Domain](<../02 HR Domain Round/HR_Domain_Round_Guide.md>).
 
 ## Core questions
 
 ### Tell me about yourself
 
-“I’m pursuing an MA in Social Work with an HR specialisation at Madras School of Social Work. Before this, I studied Sociology at Jadavpur University, which shaped my interest in people and organisations. Through internships at IOCL, GPT Group, and Union Bank of India, I’ve been exposed to payroll and employee relations, onboarding documentation, and HR administration. My dissertation studies hybrid learning and training effectiveness among bank employees. I’m now looking for an entry-level HR role where I can combine careful operations work with a people-centred approach.”
+“I’m pursuing an MA in Human Resource Management at Madras School of Social Work. Before this, I studied Sociology at Jadavpur University, which shaped my interest in people and organisations. Through internships at IOCL, GPT Group, and Union Bank of India, I’ve been exposed to payroll and employee relations, onboarding documentation, and HR administration. My dissertation studies hybrid learning and training effectiveness among bank employees. I’m now looking for an entry-level HR role where I can combine careful operations work with a people-centred approach.”
 
-**Check:** Confirm the exact degree title used by the college; the resume's summary and education section use different wording.
+**Check:** The degree is M.A. in Human Resource Management (MA HRM), 2025–27. Resume v5's education table still says "MA in Social Work (HR Specialization)", so use a corrected resume before saying this line in an interview.
 
 ### Why HR after Sociology?
 
@@ -41,20 +43,6 @@ These are **draft speaking prompts**, not verified personal statements. Sreetama
 | Tell me about teamwork | Induction or project activity | Her distinct contribution, not only “we” |
 
 For each story, write **Situation (1 sentence), Task (1), Action (2–3), Result (1), Learning (1)**. If the impact was not measured, describe a concrete verified outcome rather than making up a number.
-
-## HR domain: short response models
-
-**Recruitment versus selection:** “Recruitment attracts a pool of applicants; selection evaluates candidates against job-related criteria and chooses among them. I would define requirements first and use consistent assessment criteria.”
-
-**How would you handle an employee grievance?** “I would listen without promising an outcome, document the concern accurately, explain the relevant process and confidentiality limits, and route it to the responsible HR person. An impartial review and follow-up matter.”
-
-**How would you improve onboarding?** “I’d first identify where new joiners or managers face delays. Then I’d use a clear checklist with owners and deadlines, verify documentation, ensure role and policy orientation, and gather feedback after joining.”
-
-**An employee is underperforming. What would you do?** “Clarify expectations and evidence with the manager, understand barriers, agree on support and measurable goals, document check-ins, and review progress fairly under company policy.”
-
-**Employees did not apply training after attending. Why?** “I’d look beyond attendance: whether the training matched the job, whether learners practised, and whether managers gave time and feedback to apply it. I’d measure behaviour or work outcomes where possible.”
-
-**A manager asks for confidential employee data without a clear need.** “I would check authorisation and purpose, share only what policy permits, and seek guidance from the responsible HR lead before disclosing sensitive information.”
 
 ## Questions to ask the interviewer
 
