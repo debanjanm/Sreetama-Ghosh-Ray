@@ -26,6 +26,8 @@
 
 ## 3. Popular GD Topics (Categorized)
 
+Ready-made points for 20 of these are in [GD_Topic_Briefs.md](GD_Topic_Briefs.md).
+
 ### Current Affairs / Economy
 - Impact of AI on jobs in India
 - Is the gig economy good for employees?
