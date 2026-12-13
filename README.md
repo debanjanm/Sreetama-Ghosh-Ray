@@ -5,10 +5,10 @@ Study material for the **MA Human Resource Management (2025-2027)** programme at
 ## How the repo is organised
 
 - Top-level folders are numbered by semester: `1xx` = Semester 1, `2xx` = Semester 2, `3xx` = Semester 3, `4xx` = Semester 4. The number is the course code from the syllabus (`000 - Programme/`).
-- `n00 - General (Semester n)` holds material that is not tied to one course, such as combined past-year papers.
+- `n00 - General (Semester n)` holds material that is not tied to one course. **All past-year question papers live there**, in `Past-Year-Questions/<course folder>/`, not inside the course folders.
 - Each theory course uses the same layout, and each folder has a `README.md` saying what is inside:
 
-  `01-Books` · `02-Notes` · `03-Previous-Year-QB` · `04-Comprehensive-QB` · `05-Assignments` · `06-Resources` · `07-AI-Notes` · `99-Archive`
+  `01-Books` · `02-Notes` · `04-Comprehensive-QB` · `05-Assignments` · `06-Resources` · `07-AI-Notes` · `99-Archive`
 
 - Internship folders use `01-Plan` · `02-Report` / `02-Tasks` · `03-Presentation` · `04-Viva` · `99-Archive`.
 - Inside an assignment or task: `Brief/` (the question), `Working/` (drafts), `Final/` (what was submitted), `Reference/`.
