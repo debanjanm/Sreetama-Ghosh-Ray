@@ -31,9 +31,9 @@
 |---|---|---|---|---|---|---|
 | 1 | **BHEL Executive Trainee (HR)** | **Open** | **28 Dec 2026, 11:45 PM** [N] | **27 Jan 2027** (tentative) [N] | ✅ **Eligible**: final-year allowed, age OK, UG 90% ≥ 60%; needs ≥ 55% PG aggregate | **Apply this week.** Then 6-week CBT sprint (§3) |
 | 2 | **NSC Management Trainee (HR)** | Open | 8 Jan 2027 [3P] | 21 Feb 2027 (tentative) [3P] | ❌ **Probably not eligible.** The two sites say the PG must be **completed by 8 Jan 2027, final-year not eligible**, and age max 27 on 8 Jan 2027 | Open the official PDF (`indiaseeds.com` → Recruitment → RECTT/2/NSC/2026) and confirm. If final-year is barred, skip. Don't pay ₹1,350 on a guess |
-| 3 | **EXIM Bank MT (HR Management)** | 2026 HR notice (Advt HRM/MT/2026-27/01) **closed 14 Jun 2026** [3P]. A second 120-post MT/Manager notice was seen with a 20 Dec 2026 last date [3P, unverified]; our tracker had 11 Dec | 20 Dec 2026? (verify) | not stated | ⚠️ **Doubtful**: HR stream asks for **MBA/PGDBA/PGDBM/MMS in HRM, 60%**; an M.A. HRM may not count. Age max 28 | Check eximbankindia.in → Careers today. Apply only if the notice accepts an M.A./PG in HRM |
-| 4 | **IBPS SO — HR/Personnel Officer** | 2026-27 cycle (CRP SPL-XVI) is over: Mains result 8 Dec 2026 [3P] | next notice expected **~June–July 2027** [GK, based on 30 Jun 2026 notice] | Prelims ~late Aug 2027, Mains ~Nov 2027 [GK] | ✅ Age 20–30 OK. ⚠️ She must hold the PG result by the cut-off date in the notice; check it when it comes out | **Main long-term target.** Follow the roadmap in `01 IBPS SO HR/` |
-| 5 | **UGC-NET, subject 55** (Labour Welfare / Personnel Mgmt / IR / HRM) | Dec 2026 session: registration closed 31 Oct; exams 14–21 Dec 2026 [3P] | June 2027 session: registration usually ~Apr–May [GK] | June 2027 session [GK] | ✅ Final-year PG students are usually allowed [GK, verify] | **Strongly recommended**: NTPC, POWERGRID and other PSUs have hired HR executive trainees **on UGC-NET scores** [GK]. Same syllabus as IBPS PK |
+| 3 | **UGC-NET, subject 55** (Labour Welfare / Personnel Mgmt / IR / HRM) | Dec 2026 session: registration closed 31 Oct; exams 14–21 Dec 2026 [3P] | June 2027 session: registration usually ~Apr–May [GK] | June 2027 session [GK] | ✅ Final-year PG students are usually allowed [GK, verify] | **Strongly recommended**: NTPC, POWERGRID and other PSUs have hired HR executive trainees **on UGC-NET scores** [GK]. Same syllabus as IBPS PK |
+| 4 | **EXIM Bank MT (HR Management)** | 2026 HR notice (Advt HRM/MT/2026-27/01) **closed 14 Jun 2026** [3P]. A second 120-post MT/Manager notice was seen with a 20 Dec 2026 last date [3P, unverified]; our tracker had 11 Dec | 20 Dec 2026? (verify) | not stated | ⚠️ **Doubtful**: HR stream asks for **MBA/PGDBA/PGDBM/MMS in HRM, 60%**; an M.A. HRM may not count. Age max 28 | Check eximbankindia.in → Careers today. Apply only if the notice accepts an M.A./PG in HRM |
+| 5 | **IBPS SO — HR/Personnel Officer** | 2026-27 cycle (CRP SPL-XVI) is over: Mains result 8 Dec 2026 [3P] | next notice expected **~June–July 2027** [GK, based on 30 Jun 2026 notice] | Prelims ~late Aug 2027, Mains ~Nov 2027 [GK] | ✅ Age 20–30 OK. ⚠️ She must hold the PG result by the cut-off date in the notice; check it when it comes out | **Main long-term target.** Follow the roadmap in `05 IBPS SO HR/` |
 | 6 | **Other PSU HR trainee notices** (NTPC, POWERGRID, ONGC, SAIL, Coal India, NHPC, GAIL, IOCL, etc.) | irregular, no fixed calendar | — | — | depends on notice | Check careers pages on the 1st of every month (§6) |
 | 7 | **Other bank HR officer notices** (SBI SO HR, RBI, NABARD, Nainital Bank, etc.) | Nainital Bank 4 HR Officer posts seen [3P, details unread]. SBI / Central Bank HR posts are usually experience-based | — | — | mostly need experience | Check each one; skip if experience is required |
 | 8 | **Labour departments**: UPSC EO/AO & APFC (EPFO), Labour Enforcement Officer, State PSC Labour Welfare Officer | irregular | — | — | ✅ HR/IR/Labour-law PG fits | Watch upsc.gov.in and the state PSC sites (WBPSC for West Bengal, TNPSC for Tamil Nadu) |
@@ -96,7 +96,7 @@ Every exam above tests the **same HR Professional Knowledge (PK) syllabus**. Pre
 - [ ] Recent passport photo + signature scans, in the sizes the portal asks for
 - [ ] Class X certificate (DOB proof), BA + MA Sociology marksheets, MA HRM semester marksheets
 - [ ] Photo ID, a working email and mobile
-- [ ] Pay ₹1,072 online, then save the PDF of the form and the receipt in `02 BHEL/`
+- [ ] Pay ₹1,072 online, then save the PDF of the form and the receipt in `01 BHEL/`
 - [ ] Write the degree as **M.A. in Human Resource Management**
 
 **6-week CBT sprint (14 Dec → 26 Jan):**
@@ -106,7 +106,7 @@ Every exam above tests the **same HR Professional Knowledge (PK) syllabus**. Pre
 | 2 | 21–27 Dec | OB (motivation, leadership, groups, OD); performance + compensation |
 | 3 | 28 Dec–3 Jan | IR, trade unions, collective bargaining, discipline/grievance |
 | 4 | 4–10 Jan | **Labour Codes** (all 4): definitions, thresholds, key sections |
-| 5 | 11–17 Jan | Aptitude, reasoning and English: 1 hour/day (use the Quant guide in `01 IBPS SO HR/` and the 399 Aptitude folder). 2 full mocks |
+| 5 | 11–17 Jan | Aptitude, reasoning and English: 1 hour/day (use the Quant guide in `05 IBPS SO HR/` and the 399 Aptitude folder). 2 full mocks |
 | 6 | 18–26 Jan | 4–5 full mocks, error log, revise weak chapters. Read BHEL basics (products, units, Maharatna, CMD) for the interview |
 
 **Interview prep (if shortlisted):** BHEL business and HR structure; her IOCL internship (the chargesheet case) and her thesis on hybrid learning at Union Bank; Labour Codes impact on PSUs; "why a PSU, and why 10 years in one place".
@@ -135,7 +135,7 @@ Every exam above tests the **same HR Professional Knowledge (PK) syllabus**. Pre
 
 ## 5. IBPS SO HR/Personnel Officer — 2027 target (summary)
 
-Full plan: `01 IBPS SO HR/IBPS_SO_HR_Roadmap.md`. Corrected pattern below (from the 2026-27 notice as reported by Adda247 / Testbook [3P]).
+Full plan: `05 IBPS SO HR/IBPS_SO_HR_Roadmap.md`. Corrected pattern below (from the 2026-27 notice as reported by Adda247 / Testbook [3P]).
 
 **Last cycle (CRP SPL-XVI, 2026-27):** notice 30 Jun 2026 · apply 1–26 Jul · Prelims 29 Aug · Mains 1 Nov · Mains result 8 Dec 2026. HR/Personnel vacancies **60** (Bank of Baroda 50, Bank of Maharashtra 10). Fee ₹850 (UR). Age 20–30.
 

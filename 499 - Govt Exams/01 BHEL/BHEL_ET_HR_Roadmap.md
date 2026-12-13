@@ -17,6 +17,18 @@ HR syllabus and question bank: `../00 Common/HR_PK_Syllabus_and_Question_Pattern
 | Qualifying CBT | 40% UR/EWS [N] |
 | Pay | ₹50,000 basic in training → ₹60,000 as Executive; ~₹12 LPA [N] |
 | Catches | 10 years at the posted location; ₹5 lakh bond for 3 years after training [N] |
+| Apply | Online via the BHEL recruitment page (bhel.com/recruitment → careers.bhel.in). The form is hosted on the TCS iON portal (cdn.digialm.com), per the link Debanjan shared on 13 Dec. Open it from bhel.com, not from a forwarded link |
+
+### Supervisor Trainee (HR), Advt. 03/2026: not for her
+
+| | |
+|---|---|
+| Posts | 20 ST (HR): UR 13, OBC 3, SC 3, ST 1, EWS 0 [N] |
+| Eligibility | Full-time regular **Bachelor's in BBA / Social Work / Business Management / BBS / BMS** [N] |
+| Pay | ₹32,000 basic in training → ₹33,500; ~₹7.5 LPA; ₹3 lakh bond for 3 years [3P: Made Easy / Testbook, as shared by Debanjan] |
+| Selection | CBE + document verification (no interview) [3P: Adda247] |
+
+**Verdict: not eligible.** Her bachelor's is a **BA Sociology (Hons)**, which is not one of the listed degrees. It is also a lower-grade post than ET, and BHEL holds ET and ST exams for the same discipline on the same day, so she can only sit one [N]. **Apply for ET (HR) only.**
 
 ## 2. Exam pattern
 

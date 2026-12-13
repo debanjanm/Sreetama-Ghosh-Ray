@@ -12,7 +12,7 @@
 | **B. Own CBT** | Coal India (MT – Personnel & HR), SAIL (MT – HR), BHEL (ET – HR), NSC, GAIL in some cycles | Direct exam: HR PK + aptitude, like BHEL |
 | **C. Campus / CLAT / CAT** | A few (for example some PSUs have used CAT scores for HR); rare for an MA HRM | Usually not her route |
 
-**Takeaway:** route A is the biggest door, which is why the **UGC-NET June 2027** roadmap (`05 UGC-NET HRM/`) matters. Route B exams follow the BHEL-style pattern (`02 BHEL/`).
+**Takeaway:** route A is the biggest door, which is why the **UGC-NET June 2027** roadmap (`03 UGC-NET HRM/`) matters. Route B exams follow the BHEL-style pattern (`01 BHEL/`).
 
 ## 2. Typical pattern for an own-CBT HR exam [GK]
 
