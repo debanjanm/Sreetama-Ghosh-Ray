@@ -24,18 +24,27 @@
 
 | Section | Questions | Marks | Time |
 |---|---|---|---|
-| Professional Knowledge | 50 | 50 | 20 min |
-| Reasoning Ability | 50 | 25 | 20 min |
-| Quantitative Aptitude | — | 25 | 20 min |
-| English Language | — | 25 | 20 min |
+| English Language | 25 | 25 | 20 min |
+| Reasoning Ability | 25 | 25 | 20 min |
+| Quantitative Aptitude | 25 | 25 | 20 min |
+| **Professional Knowledge (HR)** | **25** | **50** | 20 min |
 
-**Mains** — 150 objective questions + 2 descriptive questions / 225 marks / 155 minutes:
+**Mains** — 150 objective questions (200 marks) + descriptive (25 marks) = 225 marks / 155 minutes:
 
-- **Professional Knowledge (HR): 60 objective questions, 60 marks, 45 minutes — the ONLY Mains section that counts toward merit/interview shortlist.** Reasoning, Quant, English at Mains are qualifying only.
-- Descriptive paper (English — essay/letter): 30 minutes, no negative marking.
+| Section | Questions | Marks |
+|---|---|---|
+| English Language | 30 | 30 |
+| Reasoning Ability | 40 | 40 |
+| Quantitative Aptitude | 30 | 30 |
+| **Professional Knowledge (HR)** | **50** | **100** |
+| Descriptive English (essay/letter) | 2 | 25 |
+
 - Negative marking: −0.25 per wrong objective answer (Prelims and Mains); descriptive has none.
+- Sources disagree on Mains merit: one says only PK counts, another says final merit = Mains 80% + Interview 20% (interview 100 marks). Confirm in the 2027 notice.
 
-**Takeaway: Professional Knowledge decides the outcome.** It's 50/125 marks at Prelims and the sole merit-determining section at Mains — weight prep time accordingly (see roadmap allocation below).
+*Pattern corrected 13 Dec 2026 from the CRP SPL-XVI (2026-27) pattern as reported by Adda247/Testbook. The earlier table here had wrong question counts.*
+
+**Takeaway: Professional Knowledge decides the outcome.** It's 50/125 marks at Prelims and 100/200 objective marks at Mains — weight prep time accordingly (see roadmap allocation below).
 
 ## 3. Subject-wise syllabus
 
